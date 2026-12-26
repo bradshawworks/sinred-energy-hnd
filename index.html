@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinred Energy | Energía Solar en Tocoa, Colón, Honduras</title>
+  <meta name="description" content="Sinred Energy: Sistemas de paneles solares, inversores y respaldo energético en Tocoa, Colón. Instalamos a nivel nacional en Honduras. ¡Cotizá gratis!" />
+  <meta name="keywords" content="paneles solares Honduras, energía solar Tocoa, Colón, Sinred Energy, inversores solares, respaldo energético, 12kW, 6.5kW, Zamora, Sabá, instalación solar" />
+  <meta name="author" content="Sinred Energy" />
+  <meta name="robots" content="index, follow" />
+  <meta name="geo.region" content="HN-CL" />
+  <meta name="geo.placename" content="Tocoa, Colón, Honduras" />
+
+  <!-- Open Graph / Social Sharing & Text Preview (displays logo.png) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sinred Energy" />
+  <meta property="og:title" content="Sinred Energy | Energía Solar en Honduras" />
+  <meta property="og:description" content="Más ahorro, mayor estabilidad y menos dependencia de la red eléctrica. Sistemas de 16 y 12 paneles solares con respaldo energético. Instalamos a nivel nacional." />
+  <meta property="og:image" content="logo.png" />
+  <meta property="og:image:alt" content="Logo de Sinred Energy - Energía Solar en Honduras" />
+  <meta property="og:locale" content="es_HN" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sinred Energy | Energía Solar en Honduras" />
+  <meta name="twitter:description" content="Sistemas de paneles solares, inversores y respaldo energético en Tocoa, Colón. Instalamos a nivel nacional en Honduras." />
+  <meta name="twitter:image" content="logo.png" />
+
+  <!-- LocalBusiness Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Sinred Energy",
+      "description": "Sistemas de paneles solares, inversores y respaldo energético en Tocoa, Colón. Instalamos a nivel nacional en Honduras.",
+      "image": "logo.png",
+      "logo": "logo.png",
+      "telephone": "+504-9612-1362",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-504-676-0788",
+          "contactType": "sales",
+          "areaServed": "HN",
+          "availableLanguage": ["es", "en"]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+504-9612-1362",
+          "contactType": "sales",
+          "areaServed": "HN",
+          "availableLanguage": ["es", "en"]
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle Los Negritos, Barrio Las Brisas",
+        "addressLocality": "Tocoa",
+        "addressRegion": "Colón",
+        "addressCountry": "HN"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Honduras"
+      }
+    }
+  </script>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0A2E5C',
+              dark: '#072042',
+              light: '#12427F',
+            },
+            solar: {
+              DEFAULT: '#F5A623',
+              bright: '#FFC107',
+              hover: '#E09210',
+              soft: '#FFF8E6',
+            },
+            honduras: {
+              DEFAULT: '#00BCE4',
+              soft: '#E6F8FC',
+            },
+            surface: '#F8FAFC',
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Dramatic solar-tropical background for Hero section */
+    .hero-bg {
+      background-image:
+        linear-gradient(115deg, rgba(7, 32, 66, 0.88) 0%, rgba(10, 46, 92, 0.72) 52%, rgba(245, 166, 35, 0.25) 100%),
+        url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center center;
+    }
+
+    /* Soft light solar-tinted atmospheric background for Contact section (shifted to show panels) */
+    .contact-bg {
+      background-image:
+        linear-gradient(135deg, rgba(255, 250, 238, 0.84) 0%, rgba(240, 249, 255, 0.82) 50%, rgba(255, 248, 230, 0.86) 100%),
+        url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center 85%;
+    }
+
+    /* Subtle glassmorphism for navbar on scroll */
+    .nav-scrolled {
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px -2px rgba(7, 32, 66, 0.08);
+    }
+
+    /* Animated glowing yellow/electrical border for system cards (cross-browser reliable) */
+    @keyframes spinBorder {
+      0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+      }
+      100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+      }
+    }
+
+    .electric-card-wrapper {
+      position: relative;
+      border-radius: 1.5rem; /* 24px */
+      padding: 2.5px;
+      overflow: hidden;
+      background: rgba(245, 166, 35, 0.18);
+      box-shadow: 0 10px 30px -12px rgba(10, 46, 92, 0.12);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .electric-card-wrapper:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 42px -12px rgba(10, 46, 92, 0.18), 0 0 24px -6px rgba(255, 193, 7, 0.45);
+    }
+
+    .electric-card-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 180%;
+      height: 180%;
+      background: conic-gradient(
+        from 0deg,
+        transparent 0deg,
+        transparent 210deg,
+        rgba(245, 166, 35, 0.35) 260deg,
+        #FFC107 315deg,
+        #FFF3A1 340deg,
+        #F5A623 355deg,
+        transparent 360deg
+      );
+      animation: spinBorder 5.5s linear infinite;
+      z-index: 0;
+    }
+
+    .electric-card-wrapper.delay-spin::before {
+      animation-delay: -2.75s;
+    }
+
+    .electric-card-inner {
+      position: relative;
+      z-index: 1;
+      border-radius: calc(1.5rem - 2.5px);
+      background-color: #ffffff;
+      height: 100%;
+    }
+
+    /* Smooth card elevation for standard cards */
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -12px rgba(10, 46, 92, 0.1);
+    }
+
+    /* Slower-speed fade-in animations */
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 2s cubic-bezier(0.22, 1, 0.36, 1), transform 2s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fade-in-hero {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: heroFadeIn 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .fade-in-hero-delay-1 {
+      animation-delay: 0.25s;
+    }
+    .fade-in-hero-delay-2 {
+      animation-delay: 0.55s;
+    }
+    .fade-in-hero-delay-3 {
+      animation-delay: 0.85s;
+    }
+
+    @keyframes heroFadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .fade-in-section,
+      .fade-in-hero {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+      .electric-card-wrapper::before {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-surface text-slate-800 font-sans antialiased selection:bg-solar selection:text-navy-dark">
+
+  <!-- ==================== 1. HEADER / NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-24 md:h-28 py-3">
+
+        <!-- Logo -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <img
+            src="logo.png"
+            alt="Sinred Energy Logo"
+            class="h-14 sm:h-16 md:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback-nav').classList.remove('hidden');"
+          />
+          <!-- Fallback SVG + Wordmark if logo.png is missing -->
+          <span id="logo-fallback-nav" class="hidden inline-flex items-center gap-2.5 font-display font-extrabold text-2xl tracking-tight text-navy">
+            <svg class="w-8 h-8 text-solar shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z" />
+            </svg>
+            <span>SINRED <span class="text-solar">ENERGY</span></span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <a href="#sistemas" data-i18n="nav_systems" class="hover:text-navy transition-colors">Sistemas</a>
+          <a href="#componentes" data-i18n="nav_components" class="hover:text-navy transition-colors">Componentes</a>
+          <a href="#cobertura" data-i18n="nav_coverage" class="hover:text-navy transition-colors">Cobertura</a>
+          <a href="#contacto" data-i18n="nav_contact" class="hover:text-navy transition-colors">Contacto</a>
+        </nav>
+
+        <!-- Right Controls: ES / EN Toggle + Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <button
+            id="lang-toggle"
+            type="button"
+            aria-label="Cambiar idioma / Switch language"
+            class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-navy shadow-sm hover:border-honduras hover:bg-honduras-soft/50 transition-all cursor-pointer"
+          >
+            <span id="lang-es" class="text-navy font-bold">ES</span>
+            <span class="text-slate-300">/</span>
+            <span id="lang-en" class="text-slate-400 font-medium">EN</span>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Abrir menú"
+            class="md:hidden inline-flex items-center justify-center rounded-xl p-2.5 text-navy hover:bg-slate-100 transition-colors"
+          >
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#sistemas" data-i18n="nav_systems" class="mobile-link block rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Sistemas</a>
+      <a href="#componentes" data-i18n="nav_components" class="mobile-link block rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Componentes</a>
+      <a href="#cobertura" data-i18n="nav_coverage" class="mobile-link block rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Cobertura</a>
+      <a href="#contacto" data-i18n="nav_contact" class="mobile-link block rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Contacto</a>
+      <div class="pt-2">
+        <a
+          href="https://wa.me/50496121362?text=Hola%20Sinred%20Energy%2C%20quiero%20cotizar%20un%20sistema%20solar."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="hero_cta_wa"
+          class="flex items-center justify-center gap-2 w-full rounded-full bg-solar px-5 py-3.5 text-sm font-bold text-navy-dark shadow-sm hover:bg-solar-hover transition-colors"
+        >
+          ¡Cotizá gratis por WhatsApp!
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="inicio" class="hero-bg relative min-h-[90vh] flex items-center pt-32 pb-20 overflow-hidden">
+      <!-- Subtle tropical/Caribbean-sky ambient glow -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-honduras/20 blur-3xl"></div>
+      <div class="pointer-events-none absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-honduras via-solar to-navy"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="max-w-3xl">
+          <!-- Sharp Rectangular Badge (NO rounded pill, NO left color border) -->
+          <div class="fade-in-hero inline-block bg-navy-dark/80 backdrop-blur-sm border border-white/15 px-4 py-2.5 mb-7 text-white text-xs sm:text-sm font-bold uppercase tracking-[0.18em]">
+            <span data-i18n="hero_badge">🇭🇳 Instalamos a nivel nacional</span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 data-i18n="hero_title" class="fade-in-hero fade-in-hero-delay-1 font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.12] mb-6">
+            ¡Colón sigue apostando por la energía solar!
+          </h1>
+
+          <!-- Subtitle -->
+          <p data-i18n="hero_subtitle" class="fade-in-hero fade-in-hero-delay-2 text-lg sm:text-xl text-slate-100/95 leading-relaxed max-w-2xl mb-10 font-normal">
+            Más ahorro, mayor estabilidad y menos dependencia de la red eléctrica. Cada proyecto empieza con una decisión. ¡El siguiente puede ser el tuyo!
+          </p>
+
+          <!-- CTAs -->
+          <div class="fade-in-hero fade-in-hero-delay-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a
+              href="https://wa.me/50496121362?text=Hola%20Sinred%20Energy%2C%20quiero%20cotizar%20un%20sistema%20de%20paneles%20solares."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 rounded-full bg-solar px-8 py-4 text-base font-bold text-navy-dark shadow-lg shadow-solar/25 hover:bg-solar-hover hover:-translate-y-0.5 transition-all"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.93 11.93 0 005.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 01-5.05-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 01-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.84 9.84 0 012.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span data-i18n="hero_cta_wa">¡Cotizá gratis por WhatsApp!</span>
+            </a>
+
+            <a
+              href="#sistemas"
+              class="inline-flex items-center justify-center gap-2 rounded-full bg-white/10 backdrop-blur-md border border-white/30 px-8 py-4 text-base font-semibold text-white hover:bg-white/20 transition-all"
+            >
+              <span data-i18n="hero_cta_systems">Ver Sistemas</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SYSTEMS / SERVICES SECTION ==================== -->
+    <section id="sistemas" class="py-20 sm:py-28 bg-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header (NO eyebrow subheading) -->
+        <div class="fade-in-section max-w-2xl mx-auto text-center mb-16">
+          <h2 data-i18n="sys_title" class="font-display text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+            Sistemas Solares
+          </h2>
+          <p data-i18n="sys_subtitle" class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            Diseñados para ofrecer máxima eficiencia y respaldo real en el clima de Honduras.
+          </p>
+        </div>
+
+        <!-- Two Featured System Cards with Animated Yellow Electrical Border -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+
+          <!-- Card 1: 16 Panels / 12kW Backup -->
+          <div class="fade-in-section electric-card-wrapper">
+            <div class="electric-card-inner p-8 sm:p-10 flex flex-col justify-between">
+              <div>
+                <h3 data-i18n="sys1_title" class="font-display text-2xl sm:text-3xl font-bold text-navy mb-3">
+                  Sistema de 12kW de Respaldo
+                </h3>
+                <p data-i18n="sys1_desc" class="text-slate-600 mb-8 leading-relaxed">
+                  Proyecto desarrollado cerca de Zamora y Sabá, ideal para hogares grandes, negocios o fincas que buscan independencia energética total.
+                </p>
+
+                <!-- Specs Grid -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
+                  <div class="rounded-2xl bg-surface p-4 text-center border border-slate-100">
+                    <div class="font-display text-2xl font-extrabold text-navy">16</div>
+                    <div data-i18n="spec_panels" class="text-xs font-medium text-slate-500 mt-1">Paneles Solares</div>
+                  </div>
+                  <div class="rounded-2xl bg-surface p-4 text-center border border-slate-100">
+                    <div class="font-display text-2xl font-extrabold text-navy">1</div>
+                    <div data-i18n="spec_inverter" class="text-xs font-medium text-slate-500 mt-1">Inversor</div>
+                  </div>
+                  <div class="rounded-2xl bg-solar-soft p-4 text-center border border-solar/30">
+                    <div class="font-display text-2xl font-extrabold text-navy">12kW</div>
+                    <div data-i18n="spec_backup" class="text-xs font-medium text-slate-600 mt-1">Respaldo</div>
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="https://wa.me/50496121362?text=Hola%20Sinred%20Energy%2C%20me%20interesa%20cotizar%20el%20sistema%20de%2016%20paneles%20con%2012kW%20de%20respaldo."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 w-full rounded-full bg-navy px-6 py-3.5 text-sm font-bold text-white hover:bg-navy-light transition-colors"
+              >
+                <span data-i18n="sys_cta">Cotizar este sistema</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: 12 Panels / 6.5kW Backup -->
+          <div class="fade-in-section electric-card-wrapper delay-spin">
+            <div class="electric-card-inner p-8 sm:p-10 flex flex-col justify-between">
+              <div>
+                <h3 data-i18n="sys2_title" class="font-display text-2xl sm:text-3xl font-bold text-navy mb-3">
+                  Sistema de 6.5kW de Respaldo
+                </h3>
+                <p data-i18n="sys2_desc" class="text-slate-600 mb-8 leading-relaxed">
+                  La opción perfecta para reducir drásticamente tu factura eléctrica y mantener tus equipos esenciales funcionando ante cualquier apagón.
+                </p>
+
+                <!-- Specs Grid -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
+                  <div class="rounded-2xl bg-surface p-4 text-center border border-slate-100">
+                    <div class="font-display text-2xl font-extrabold text-navy">12</div>
+                    <div data-i18n="spec_panels" class="text-xs font-medium text-slate-500 mt-1">Paneles Solares</div>
+                  </div>
+                  <div class="rounded-2xl bg-surface p-4 text-center border border-slate-100">
+                    <div class="font-display text-2xl font-extrabold text-navy">1</div>
+                    <div data-i18n="spec_inverter" class="text-xs font-medium text-slate-500 mt-1">Inversor</div>
+                  </div>
+                  <div class="rounded-2xl bg-honduras-soft p-4 text-center border border-honduras/30">
+                    <div class="font-display text-2xl font-extrabold text-navy">6.5kW</div>
+                    <div data-i18n="spec_backup" class="text-xs font-medium text-slate-600 mt-1">Respaldo</div>
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="https://wa.me/50496121362?text=Hola%20Sinred%20Energy%2C%20me%20interesa%20cotizar%20el%20sistema%20de%2012%20paneles%20con%206.5kW%20de%20respaldo."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 w-full rounded-full bg-surface border border-slate-200 px-6 py-3.5 text-sm font-bold text-navy hover:bg-navy hover:text-white hover:border-navy transition-all"
+              >
+                <span data-i18n="sys_cta">Cotizar este sistema</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Benefit Highlights -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="fade-in-section flex items-start gap-4 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+            <div class="shrink-0 w-12 h-12 rounded-xl bg-solar-soft flex items-center justify-center text-solar">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <h4 data-i18n="ben1_title" class="font-display font-bold text-navy text-lg mb-1">Más ahorro</h4>
+              <p data-i18n="ben1_desc" class="text-sm text-slate-600 leading-relaxed">Reduce tu gasto mensual de energía desde el primer día con luz solar gratuita.</p>
+            </div>
+          </div>
+
+          <div class="fade-in-section flex items-start gap-4 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+            <div class="shrink-0 w-12 h-12 rounded-xl bg-honduras-soft flex items-center justify-center text-honduras">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div>
+              <h4 data-i18n="ben2_title" class="font-display font-bold text-navy text-lg mb-1">Mayor estabilidad</h4>
+              <p data-i18n="ben2_desc" class="text-sm text-slate-600 leading-relaxed">Protege tus electrodomésticos y equipos con energía limpia y constante.</p>
+            </div>
+          </div>
+
+          <div class="fade-in-section flex items-start gap-4 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+            <div class="shrink-0 w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center text-navy">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <div>
+              <h4 data-i18n="ben3_title" class="font-display font-bold text-navy text-lg mb-1">Menos dependencia de la red eléctrica</h4>
+              <p data-i18n="ben3_desc" class="text-sm text-slate-600 leading-relaxed">Disfrutá de energía continua gracias a nuestro sistema de respaldo energético.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PURE WHITE COMPONENTS SHOWCASE ==================== -->
+    <section id="componentes" class="py-20 sm:py-28 bg-white border-y border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header (NO eyebrow subheading) -->
+        <div class="fade-in-section max-w-2xl mx-auto text-center mb-16">
+          <h2 data-i18n="comp_title" class="font-display text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">
+            Componentes
+          </h2>
+        </div>
+
+        <!-- 3 Standalone Images (i1.jpg, i2.jpg, i3.jpg) with NO text/descriptions -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="fade-in-section card-hover group bg-white rounded-3xl p-6 border border-slate-100 flex items-center justify-center">
+            <div class="w-full h-72 bg-white rounded-2xl flex items-center justify-center p-4 overflow-hidden">
+              <img
+                src="i1.jpg"
+                alt="Paneles Solares Sinred Energy"
+                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                onerror="this.src='https://placehold.co/400x300/FFFFFF/0A2E5C?text=i1.jpg'"
+              />
+            </div>
+          </div>
+
+          <div class="fade-in-section card-hover group bg-white rounded-3xl p-6 border border-slate-100 flex items-center justify-center">
+            <div class="w-full h-72 bg-white rounded-2xl flex items-center justify-center p-4 overflow-hidden">
+              <img
+                src="i2.jpg"
+                alt="Inversor Solar Sinred Energy"
+                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                onerror="this.src='https://placehold.co/400x300/FFFFFF/0A2E5C?text=i2.jpg'"
+              />
+            </div>
+          </div>
+
+          <div class="fade-in-section card-hover group bg-white rounded-3xl p-6 border border-slate-100 flex items-center justify-center">
+            <div class="w-full h-72 bg-white rounded-2xl flex items-center justify-center p-4 overflow-hidden">
+              <img
+                src="i3.jpg"
+                alt="Respaldo Energético Sinred Energy"
+                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                onerror="this.src='https://placehold.co/400x300/FFFFFF/0A2E5C?text=i3.jpg'"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SLIM GOOGLE MAPS SECTION ==================== -->
+    <section id="cobertura" class="fade-in-section relative w-full h-[280px] sm:h-[320px] bg-slate-200 overflow-hidden">
+      <iframe
+        title="Mapa de Barrio Las Brisas, Tocoa, Colón, Honduras"
+        class="w-full h-full border-0 grayscale-[18%] contrast-[1.03]"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Barrio%20Las%20Brisas,%20Tocoa,%20Colon,%20Honduras&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      ></iframe>
+
+      <div class="pointer-events-none absolute bottom-5 left-1/2 -translate-x-1/2 sm:left-8 sm:translate-x-0 z-10 w-[92%] sm:w-auto">
+        <div class="inline-flex items-center gap-2.5 rounded-full bg-white/95 backdrop-blur-md px-5 py-2.5 shadow-lg border border-slate-200/80 text-sm font-semibold text-navy">
+          <span class="w-2.5 h-2.5 rounded-full bg-honduras animate-pulse shrink-0"></span>
+          <span data-i18n="map_pill">Barrio Las Brisas, Tocoa, Colón — Servicio a nivel nacional</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT SECTION ==================== -->
+    <section id="contacto" class="contact-bg relative py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+          <!-- Left Column: Info (NO eyebrow subheading) -->
+          <div class="fade-in-section lg:col-span-5">
+            <h2 data-i18n="contact_title" class="font-display text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+              Contacto
+            </h2>
+            <p data-i18n="contact_subtitle" class="text-slate-700 text-base leading-relaxed mb-10">
+              Cada proyecto empieza con una decisión. Escribinos por WhatsApp o completá el formulario para recibir tu cotización gratis.
+            </p>
+
+            <div class="space-y-6">
+              <!-- Address -->
+              <div class="flex items-start gap-4">
+                <div class="shrink-0 w-11 h-11 rounded-xl bg-white/90 border border-slate-200 flex items-center justify-center text-navy shadow-sm">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 data-i18n="contact_addr_label" class="font-display font-bold text-navy text-sm mb-0.5">Dirección</h4>
+                  <p class="text-slate-700 text-sm leading-relaxed">
+                    Calle Los Negritos, Barrio Las Brisas<br />
+                    Tocoa, Colón, Honduras 🇭🇳
+                  </p>
+                </div>
+              </div>
+
+              <!-- WhatsApp Numbers -->
+              <div class="flex items-start gap-4">
+                <div class="shrink-0 w-11 h-11 rounded-xl bg-solar-soft border border-solar/40 flex items-center justify-center text-navy shadow-sm">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.93 11.93 0 005.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 01-5.05-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 01-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.84 9.84 0 012.9 7c0 5.46-4.44 9.89-9.9 9.89z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-navy text-sm mb-1.5">WhatsApp</h4>
+                  <div class="flex flex-col gap-1.5">
+                    <a
+                      href="https://wa.me/5046760788"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-sm font-semibold text-navy hover:text-honduras transition-colors inline-flex items-center gap-1.5"
+                    >
+                      +1 (504) 676 0788
+                    </a>
+                    <a
+                      href="https://wa.me/50496121362"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-sm font-semibold text-navy hover:text-honduras transition-colors inline-flex items-center gap-1.5"
+                    >
+                      +(504) 9612 1362
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Quote Form -->
+          <div class="fade-in-section lg:col-span-7">
+            <form id="quote-form" class="bg-white/95 backdrop-blur-sm rounded-3xl p-8 sm:p-10 border border-white shadow-xl shadow-navy/5 space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" data-i18n="form_name" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-2">
+                    Nombre
+                  </label>
+                  <input
+                    id="name"
+                    type="text"
+                    required
+                    placeholder="Ej. Carlos Martínez"
+                    class="w-full rounded-xl border border-slate-200 bg-surface px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:border-honduras focus:bg-white focus:outline-none focus:ring-2 focus:ring-honduras/20 transition-all"
+                  />
+                </div>
+                <div>
+                  <label for="phone" data-i18n="form_phone" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-2">
+                    Teléfono / WhatsApp
+                  </label>
+                  <input
+                    id="phone"
+                    type="tel"
+                    required
+                    placeholder="Ej. 9612-1362"
+                    class="w-full rounded-xl border border-slate-200 bg-surface px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:border-honduras focus:bg-white focus:outline-none focus:ring-2 focus:ring-honduras/20 transition-all"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="system" data-i18n="form_system" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-2">
+                  Sistema de interés
+                </label>
+                <select
+                  id="system"
+                  class="w-full rounded-xl border border-slate-200 bg-surface px-4 py-3 text-sm text-slate-800 focus:border-honduras focus:bg-white focus:outline-none focus:ring-2 focus:ring-honduras/20 transition-all"
+                >
+                  <option value="16 paneles solares, 1 inversor y 12kW de respaldo" data-i18n="opt_12kw">
+                    16 paneles solares + 1 inversor + 12kW de respaldo
+                  </option>
+                  <option value="12 paneles solares, 1 inversor y 6.5kW de respaldo" data-i18n="opt_65kw">
+                    12 paneles solares + 1 inversor + 6.5kW de respaldo
+                  </option>
+                  <option value="Asesoría personalizada" data-i18n="opt_custom">
+                    Asesoría personalizada / Otro tamaño
+                  </option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" data-i18n="form_message" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-2">
+                  Mensaje
+                </label>
+                <textarea
+                  id="message"
+                  rows="3"
+                  placeholder="Cuéntanos tu ciudad o consumo aproximado..."
+                  class="w-full rounded-xl border border-slate-200 bg-surface px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:border-honduras focus:bg-white focus:outline-none focus:ring-2 focus:ring-honduras/20 transition-all resize-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-solar px-8 py-4 text-sm font-bold text-navy-dark shadow-md hover:bg-solar-hover transition-all cursor-pointer"
+              >
+                <span data-i18n="form_submit">Enviar cotización por WhatsApp</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. DARK NAVY FOOTER ==================== -->
+  <footer class="bg-navy-dark text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+        <!-- Brand -->
+        <a href="#inicio" class="inline-flex items-center gap-2.5">
+          <img
+            src="logo.png"
+            alt="Sinred Energy Logo"
+            class="h-10 w-auto object-contain brightness-0 invert"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback-foot').classList.remove('hidden');"
+          />
+          <span id="logo-fallback-foot" class="hidden font-display font-extrabold text-xl tracking-tight text-white">
+            SINRED <span class="text-solar">ENERGY</span>
+          </span>
+        </a>
+
+        <!-- Subtle 5-star Honduran motif -->
+        <div class="flex items-center gap-2.5 text-honduras" aria-hidden="true">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+          <svg class="w-4 h-4 fill-current text-solar" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        </div>
+
+        <!-- Copyright & Credit -->
+        <div class="text-center md:text-right text-sm text-slate-300">
+          <p>© 2026 <span class="font-semibold text-white">Sinred Energy</span>. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+          <p data-i18n="footer_pride" class="text-xs text-slate-400 mt-1">Orgullosamente en Tocoa, Colón 🇭🇳</p>
+          <p class="text-xs text-slate-400 mt-1.5">
+            Site by <a href="https://bradshawworks.com" target="_blank" rel="noopener noreferrer" class="font-medium text-solar hover:text-white underline decoration-solar/50 underline-offset-2 transition-colors">Bradshawworks.com</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // Translation dictionary (ES / EN)
+    const translations = {
+      es: {
+        nav_systems: 'Sistemas',
+        nav_components: 'Componentes',
+        nav_coverage: 'Cobertura',
+        nav_contact: 'Contacto',
+        hero_badge: '🇭🇳 Instalamos a nivel nacional',
+        hero_title: '¡Colón sigue apostando por la energía solar!',
+        hero_subtitle: 'Más ahorro, mayor estabilidad y menos dependencia de la red eléctrica. Cada proyecto empieza con una decisión. ¡El siguiente puede ser el tuyo!',
+        hero_cta_wa: '¡Cotizá gratis por WhatsApp!',
+        hero_cta_systems: 'Ver Sistemas',
+        sys_title: 'Sistemas Solares',
+        sys_subtitle: 'Diseñados para ofrecer máxima eficiencia y respaldo real en el clima de Honduras.',
+        sys1_title: 'Sistema de 12kW de Respaldo',
+        sys1_desc: 'Proyecto desarrollado cerca de Zamora y Sabá, ideal para hogares grandes, negocios o fincas que buscan independencia energética total.',
+        sys2_title: 'Sistema de 6.5kW de Respaldo',
+        sys2_desc: 'La opción perfecta para reducir drásticamente tu factura eléctrica y mantener tus equipos esenciales funcionando ante cualquier apagón.',
+        spec_panels: 'Paneles Solares',
+        spec_inverter: 'Inversor',
+        spec_backup: 'Respaldo',
+        sys_cta: 'Cotizar este sistema',
+        ben1_title: 'Más ahorro',
+        ben1_desc: 'Reduce tu gasto mensual de energía desde el primer día con luz solar gratuita.',
+        ben2_title: 'Mayor estabilidad',
+        ben2_desc: 'Protege tus electrodomésticos y equipos con energía limpia y constante.',
+        ben3_title: 'Menos dependencia de la red eléctrica',
+        ben3_desc: 'Disfrutá de energía continua gracias a nuestro sistema de respaldo energético.',
+        comp_title: 'Componentes',
+        map_pill: 'Barrio Las Brisas, Tocoa, Colón — Servicio a nivel nacional',
+        contact_title: 'Contacto',
+        contact_subtitle: 'Cada proyecto empieza con una decisión. Escribinos por WhatsApp o completá el formulario para recibir tu cotización gratis.',
+        contact_addr_label: 'Dirección',
+        form_name: 'Nombre',
+        form_phone: 'Teléfono / WhatsApp',
+        form_system: 'Sistema de interés',
+        opt_12kw: '16 paneles solares + 1 inversor + 12kW de respaldo',
+        opt_65kw: '12 paneles solares + 1 inversor + 6.5kW de respaldo',
+        opt_custom: 'Asesoría personalizada / Otro tamaño',
+        form_message: 'Mensaje',
+        form_submit: 'Enviar cotización por WhatsApp',
+        footer_rights: 'Todos los derechos reservados.',
+        footer_pride: 'Orgullosamente en Tocoa, Colón 🇭🇳',
+      },
+      en: {
+        nav_systems: 'Systems',
+        nav_components: 'Components',
+        nav_coverage: 'Coverage',
+        nav_contact: 'Contact',
+        hero_badge: '🇭🇳 Nationwide Installation',
+        hero_title: 'Colón keeps betting on solar energy!',
+        hero_subtitle: 'More savings, greater stability, and less dependence on the power grid. Every project starts with a decision. The next one could be yours!',
+        hero_cta_wa: 'Get a free quote on WhatsApp!',
+        hero_cta_systems: 'View Systems',
+        sys_title: 'Solar Systems',
+        sys_subtitle: 'Engineered for maximum efficiency and reliable backup power in the Honduran climate.',
+        sys1_title: '12kW Backup System',
+        sys1_desc: 'Project developed near Zamora and Sabá, ideal for large homes, businesses, or farms seeking full energy independence.',
+        sys2_title: '6.5kW Backup System',
+        sys2_desc: 'The perfect option to drastically lower your electric bill and keep essential appliances running through any outage.',
+        spec_panels: 'Solar Panels',
+        spec_inverter: 'Inverter',
+        spec_backup: 'Backup',
+        sys_cta: 'Quote this system',
+        ben1_title: 'More Savings',
+        ben1_desc: 'Lower your monthly electricity bill from day one with free sunlight.',
+        ben2_title: 'Greater Stability',
+        ben2_desc: 'Protect your appliances and equipment with clean, consistent power.',
+        ben3_title: 'Less Grid Dependence',
+        ben3_desc: 'Enjoy continuous power thanks to our reliable energy backup system.',
+        comp_title: 'Components',
+        map_pill: 'Barrio Las Brisas, Tocoa, Colón — Nationwide service',
+        contact_title: 'Contact',
+        contact_subtitle: 'Every project starts with a decision. Message us on WhatsApp or fill out the form for your free quote.',
+        contact_addr_label: 'Address',
+        form_name: 'Name',
+        form_phone: 'Phone / WhatsApp',
+        form_system: 'System of interest',
+        opt_12kw: '16 solar panels + 1 inverter + 12kW backup',
+        opt_65kw: '12 solar panels + 1 inverter + 6.5kW backup',
+        opt_custom: 'Custom consultation / Other size',
+        form_message: 'Message',
+        form_submit: 'Send quote via WhatsApp',
+        footer_rights: 'All rights reserved.',
+        footer_pride: 'Proudly in Tocoa, Colón 🇭🇳',
+      }
+    };
+
+    let currentLang = 'es';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      const nameInput = document.getElementById('name');
+      const msgInput = document.getElementById('message');
+      if (lang === 'en') {
+        nameInput.placeholder = 'e.g. Carlos Martinez';
+        msgInput.placeholder = 'Tell us your city or approximate monthly bill...';
+      } else {
+        nameInput.placeholder = 'Ej. Carlos Martínez';
+        msgInput.placeholder = 'Cuéntanos tu ciudad o consumo aproximado...';
+      }
+
+      const esSpan = document.getElementById('lang-es');
+      const enSpan = document.getElementById('lang-en');
+      if (lang === 'es') {
+        esSpan.className = 'text-navy font-bold';
+        enSpan.className = 'text-slate-400 font-medium';
+      } else {
+        esSpan.className = 'text-slate-400 font-medium';
+        enSpan.className = 'text-navy font-bold';
+      }
+    }
+
+    document.getElementById('lang-toggle').addEventListener('click', () => {
+      setLanguage(currentLang === 'es' ? 'en' : 'es');
+    });
+
+    // Navbar scroll styling
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('nav-scrolled');
+      } else {
+        navbar.classList.remove('nav-scrolled');
+      }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const openIcon = document.getElementById('menu-icon-open');
+    const closeIcon = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      openIcon.classList.toggle('hidden', !isHidden);
+      closeIcon.classList.toggle('hidden', isHidden);
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+      });
+    });
+
+    // Scroll-triggered slow fade-in observer
+    const fadeElements = document.querySelectorAll('.fade-in-section');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      fadeElements.forEach((el) => observer.observe(el));
+    } else {
+      fadeElements.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // WhatsApp Quote Form submission
+    document.getElementById('quote-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const system = document.getElementById('system').value;
+      const message = document.getElementById('message').value.trim();
+
+      const greeting = currentLang === 'en'
+        ? `Hello Sinred Energy! My name is ${name}.`
+        : `¡Hola Sinred Energy! Mi nombre es ${name}.`;
+      const details = currentLang === 'en'
+        ? `Phone: ${phone}\nSystem of interest: ${system}`
+        : `Teléfono: ${phone}\nSistema de interés: ${system}`;
+      const extra = message
+        ? (currentLang === 'en' ? `\nMessage: ${message}` : `\nMensaje: ${message}`)
+        : '';
+
+      const fullText = encodeURIComponent(`${greeting}\n${details}${extra}`);
+      window.open(`https://wa.me/50496121362?text=${fullText}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
