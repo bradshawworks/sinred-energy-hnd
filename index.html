@@ -270,7 +270,7 @@
           <!-- Fallback SVG + Wordmark if logo.png is missing -->
           <span id="logo-fallback-nav" class="hidden inline-flex items-center gap-2.5 font-display font-extrabold text-2xl tracking-tight text-navy">
             <svg class="w-8 h-8 text-solar shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z" />
+              <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.591 1.591z" />
             </svg>
             <span>SINRED <span class="text-solar">ENERGY</span></span>
           </span>
@@ -641,7 +641,7 @@
                   <h4 class="font-display font-bold text-navy text-sm mb-1.5">WhatsApp</h4>
                   <div class="flex flex-col gap-1.5">
                     <a
-                      href="https://wa.me/5046760788"
+                      href="https://wa.me/15046760788"
                       target="_blank"
                       rel="noopener noreferrer"
                       class="text-sm font-semibold text-navy hover:text-honduras transition-colors inline-flex items-center gap-1.5"
@@ -657,6 +657,24 @@
                       +(504) 9612 1362
                     </a>
                   </div>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="flex items-start gap-4">
+                <div class="shrink-0 w-11 h-11 rounded-xl bg-honduras-soft border border-honduras/40 flex items-center justify-center text-navy shadow-sm">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 data-i18n="contact_email_label" class="font-display font-bold text-navy text-sm mb-0.5">Correo electrónico</h4>
+                  <a
+                    href="mailto:sinred26@yahoo.com"
+                    class="text-sm font-semibold text-navy hover:text-honduras transition-colors"
+                  >
+                    sinred26@yahoo.com
+                  </a>
                 </div>
               </div>
             </div>
@@ -724,15 +742,28 @@
                 ></textarea>
               </div>
 
-              <button
-                type="submit"
-                class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-solar px-8 py-4 text-sm font-bold text-navy-dark shadow-md hover:bg-solar-hover transition-all cursor-pointer"
-              >
-                <span data-i18n="form_submit">Enviar cotización por WhatsApp</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </button>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                <button
+                  type="submit"
+                  class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-solar px-6 py-4 text-sm font-bold text-navy-dark shadow-md hover:bg-solar-hover transition-all cursor-pointer"
+                >
+                  <span data-i18n="form_submit">Enviar por WhatsApp</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+
+                <button
+                  id="email-submit-btn"
+                  type="button"
+                  class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-navy px-6 py-4 text-sm font-bold text-white shadow-md hover:bg-navy-light transition-all cursor-pointer"
+                >
+                  <span data-i18n="form_submit_email">Enviar por correo</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </button>
+              </div>
             </form>
           </div>
 
@@ -816,6 +847,7 @@
         contact_title: 'Contacto',
         contact_subtitle: 'Cada proyecto empieza con una decisión. Escribinos por WhatsApp o completá el formulario para recibir tu cotización gratis.',
         contact_addr_label: 'Dirección',
+        contact_email_label: 'Correo electrónico',
         form_name: 'Nombre',
         form_phone: 'Teléfono / WhatsApp',
         form_system: 'Sistema de interés',
@@ -823,7 +855,8 @@
         opt_65kw: '12 paneles solares + 1 inversor + 6.5kW de respaldo',
         opt_custom: 'Asesoría personalizada / Otro tamaño',
         form_message: 'Mensaje',
-        form_submit: 'Enviar cotización por WhatsApp',
+        form_submit: 'Enviar por WhatsApp',
+        form_submit_email: 'Enviar por correo',
         footer_rights: 'Todos los derechos reservados.',
         footer_pride: 'Orgullosamente en Tocoa, Colón 🇭🇳',
       },
@@ -858,6 +891,7 @@
         contact_title: 'Contact',
         contact_subtitle: 'Every project starts with a decision. Message us on WhatsApp or fill out the form for your free quote.',
         contact_addr_label: 'Address',
+        contact_email_label: 'Email',
         form_name: 'Name',
         form_phone: 'Phone / WhatsApp',
         form_system: 'System of interest',
@@ -865,7 +899,8 @@
         opt_65kw: '12 solar panels + 1 inverter + 6.5kW backup',
         opt_custom: 'Custom consultation / Other size',
         form_message: 'Message',
-        form_submit: 'Send quote via WhatsApp',
+        form_submit: 'Send via WhatsApp',
+        form_submit_email: 'Send via email',
         footer_rights: 'All rights reserved.',
         footer_pride: 'Proudly in Tocoa, Colón 🇭🇳',
       }
@@ -955,9 +990,9 @@
       fadeElements.forEach((el) => el.classList.add('is-visible'));
     }
 
-    // WhatsApp Quote Form submission
-    document.getElementById('quote-form').addEventListener('submit', (e) => {
-      e.preventDefault();
+    // Helper to build the quote message text
+    const quoteForm = document.getElementById('quote-form');
+    function getQuoteMessage() {
       const name = document.getElementById('name').value.trim();
       const phone = document.getElementById('phone').value.trim();
       const system = document.getElementById('system').value;
@@ -973,8 +1008,27 @@
         ? (currentLang === 'en' ? `\nMessage: ${message}` : `\nMensaje: ${message}`)
         : '';
 
-      const fullText = encodeURIComponent(`${greeting}\n${details}${extra}`);
-      window.open(`https://wa.me/50496121362?text=${fullText}`, '_blank', 'noopener,noreferrer');
+      return `${greeting}\n${details}${extra}`;
+    }
+
+    // WhatsApp Quote Form submission (+1 (504) 676 0788)
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!quoteForm.reportValidity()) return;
+      const fullText = encodeURIComponent(getQuoteMessage());
+      window.open(`https://wa.me/15046760788?text=${fullText}`, '_blank', 'noopener,noreferrer');
+    });
+
+    // Email Quote Form submission (sinred26@yahoo.com)
+    document.getElementById('email-submit-btn').addEventListener('click', () => {
+      if (!quoteForm.reportValidity()) return;
+      const subject = encodeURIComponent(
+        currentLang === 'en'
+          ? 'Solar Quote Request - Sinred Energy'
+          : 'Solicitud de cotización solar - Sinred Energy'
+      );
+      const body = encodeURIComponent(getQuoteMessage());
+      window.location.href = `mailto:sinred26@yahoo.com?subject=${subject}&body=${body}`;
     });
   </script>
 </body>
